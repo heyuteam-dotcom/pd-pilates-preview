@@ -1,0 +1,18 @@
+/* The new experience wording occupies the approved header area only. */
+body[data-layout=dual] .hero-sixty-minute{height:250.75px;display:flex;flex-direction:column;align-items:center}
+body[data-layout=dual] .hero-sixty-minute .eyebrow{margin:0 0 12px;font-size:20px;line-height:1.2}
+body[data-layout=dual] .hero-sixty-minute h1{margin:0 0 8px;font-size:56px;line-height:1.2;letter-spacing:5px;color:#896b58}
+body[data-layout=dual] .experience-breakdown{color:#6d6b65;font-size:36px;line-height:1.32;font-weight:600;letter-spacing:2px}
+body[data-layout=dual] .experience-breakdown p{margin:0;white-space:nowrap}
+body[data-layout=dual] .experience-breakdown .duration{margin-right:3px}
+body[data-layout=dual] .time-emphasis{font-weight:700;background:linear-gradient(transparent 72%,rgba(244,225,155,.48) 72%,rgba(244,225,155,.48) 96%,transparent 96%);box-decoration-break:clone;-webkit-box-decoration-break:clone}
+body[data-layout=dual] .hero-sixty-minute .subtitle{margin-top:auto;font-size:25px;line-height:1.4}
+@media(max-width:760px){
+ body[data-layout=dual] .hero-sixty-minute{height:auto;min-height:0}
+ body[data-layout=dual] .hero-sixty-minute .eyebrow{margin-bottom:14px;font-size:17px}
+ body[data-layout=dual] .hero-sixty-minute h1{font-size:clamp(36px,8vw,50px);line-height:1.4;letter-spacing:2px;margin-bottom:12px}
+ body[data-layout=dual] .experience-breakdown{font-size:clamp(20px,5.3vw,34px);line-height:1.55;letter-spacing:.3px}
+ body[data-layout=dual] .experience-breakdown .duration{margin-right:1px}
+ body[data-layout=dual] .hero-sixty-minute .subtitle{margin-top:20px;font-size:clamp(18px,5.1vw,21px);gap:10px}
+ body[data-layout=dual] .hero-sixty-minute .subtitle i{width:22px;flex-shrink:0}
+}

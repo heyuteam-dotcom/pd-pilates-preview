@@ -1,0 +1,23 @@
+/* Replace only the three-icon block inside the dual-plan image. */
+body[data-layout=dual] .items{grid-template-columns:repeat(5,minmax(0,1fr));height:366.984375px;min-height:366.984375px;align-items:start}
+body[data-layout=dual] .items .item{position:relative;padding:14px 8px 0;min-width:0}
+body[data-layout=dual] .orbit.middle i{display:none}
+body[data-layout=dual] .items .item:not(:last-child)::after{content:"";position:absolute;right:-3px;top:72px;width:6px;height:6px;border-radius:50%;background:#a37c61}
+body[data-layout=dual] .items .medallion{width:116px;height:116px;margin:0 auto 10px}
+body[data-layout=dual] .items .medallion img{display:block;width:59px;height:59px;object-fit:contain}
+body[data-layout=dual] .items .num{font-size:46px;line-height:1.12}
+body[data-layout=dual] .items .item h2{font-family:inherit;font-size:clamp(16px,2.14vw,24px);line-height:1.4;letter-spacing:0;margin:7px 0 10px;white-space:nowrap;color:#47382e}
+body[data-layout=dual] .items .copy{font-size:clamp(14px,1.7vw,19.2px);line-height:1.65;letter-spacing:0;color:#604a3b}
+body[data-layout=dual] .items .copy strong{font-weight:700;color:#79553d}
+@media(min-width:761px) and (max-width:950px){body[data-layout=dual] .items .item{padding-left:4px;padding-right:4px}body[data-layout=dual] .items .medallion{width:96px;height:96px}body[data-layout=dual] .items .medallion img{width:53px;height:53px}body[data-layout=dual] .items .num{font-size:39px}}
+@media(max-width:760px){
+ body[data-layout=dual] .items{height:auto;min-height:0;grid-template-columns:1fr;gap:0}
+ body[data-layout=dual] .items .item{display:grid;grid-template-columns:86px minmax(0,1fr);grid-template-areas:'icon number' 'icon title' 'icon copy';gap:0 18px;align-items:start;text-align:left;min-height:160px;padding:22px 7px 24px}
+ body[data-layout=dual] .items .item+.item{border-left:0;border-top:1px solid rgba(157,125,105,.28)}
+ body[data-layout=dual] .items .item::after{display:none}
+ body[data-layout=dual] .items .medallion{grid-area:icon;width:82px;height:82px;align-self:center;margin:0}
+ body[data-layout=dual] .items .medallion img{width:45px;height:45px}
+ body[data-layout=dual] .items .num{grid-area:number;font-size:31px;line-height:1.15}
+ body[data-layout=dual] .items .item h2{grid-area:title;font-size:22px;white-space:normal;margin:4px 0 6px;line-height:1.4}
+ body[data-layout=dual] .items .copy{grid-area:copy;font-size:18px;line-height:1.65}
+}
